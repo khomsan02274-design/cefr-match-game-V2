@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CEFR Match Game</title>
+
+    <!-- 🟢 ฟอนต์ Kanit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- ไฟล์สไตล์ CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>CEFR Match Game</h1>
+
+    <!-- ป้ายคะแนน -->
+    <div class="score-board">
+        🎯 จับคู่สำเร็จ: <span id="score">0</span> / <span id="total-words">0</span>
+    </div>
+
+    <!-- กล่องแสดงการ์ดเกม -->
+    <div class="container">
+        <!-- คอลัมน์ฝั่งซ้าย (คำศัพท์) -->
+        <div class="column-wrapper">
+            <h2 class="column-title">📌 คำศัพท์ (เลื่อน ↕)</h2>
+            <div id="left" class="column"></div>
+        </div>
+
+        <!-- คอลัมน์ฝั่งขวา (คำพ้องความหมาย) -->
+        <div class="column-wrapper">
+            <h2 class="column-title">💡 คำพ้องความหมาย (A-Z)</h2>
+            <div id="right" class="column"></div>
+        </div>
+    </div>
+
+    <!-- ปุ่มควบคุม -->
+    <div class="buttons">
+        <button id="reveal-all">📖 เปิดเฉลยทั้งหมดเพื่อท่องจำ</button>
+        <button id="restart">🔄 สุ่มเริ่มต้นใหม่ทั้งหมด</button>
+    </div>
+
+    <!-- เครดิตด้านล่าง (เปลี่ยนอิโมจิเรียบร้อย) -->
+    <footer class="footer-credit">
+        By M.Khomsan Kalampha 💖🌈
+    </footer>
+
+    <!-- เรียกใช้ไฟล์ JS -->
+    <script src="script.js"></script>
+</body>
+</html>
